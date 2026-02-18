@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Chromedriver binary (too large for git)
+chromedriver.exe
+chromedriver
+
+# Resultados (generados por el script)
+resultados/
+resultado_*.html
+
+# Excel de entrada (datos del usuario)
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
